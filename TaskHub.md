@@ -9,4 +9,4 @@ Julieta Lozano‼️
 
 ## Purpose
 
-## Mision and Vision
+## Mission and Vision
