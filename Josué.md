@@ -52,14 +52,7 @@ We are committed to combining:
 
 ### 🌍 Vision
 
-To become a modern and reliable solution for managing software development projects, transforming how companies organize, execute, and deliver technological solutions.
-
-We envision a platform that:
-
-- 🌐 Adapts to companies of different sizes  
-- ⚡ Scales alongside organizational growth  
-- 🔍 Provides intelligent insights for better decision-making  
-- 🏆 Sets a benchmark for next-generation project management systems  
+Become a modern and reliable solution for managing software development projects, transforming how companies organize, execute, and deliver technological solutions.
 
 ---
 
