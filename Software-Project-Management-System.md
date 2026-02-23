@@ -1,4 +1,4 @@
-# 🚀 Software Project Management System  
+# 🚀 Taskhub
 ✨ *Built on Monday. Designed on Tuesday. Developed by Friday's.*
 
 ---
