@@ -33,15 +33,13 @@ The platform will allow users to:
 - Monitor project status through dashboards  
 - Generate reports for performance analysis  
 
-Ultimately, this system will streamline workflows and enhance strategic decision-making within the organization.
-
 ---
 
 ## 🎯 Mission and Vision
 
 ### 🚀 Mission
 
-To develop a robust, scalable, and user-friendly software project management system that enhances collaboration, increases operational efficiency, and empowers organizations to successfully deliver high-quality software products on time and within budget.
+Develop a robust, scalable, and user-friendly software project management system that enhances collaboration, increases operational efficiency, and empowers organizations to successfully deliver high-quality software products on time and within budget.
 
 We are committed to combining:
 
