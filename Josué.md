@@ -65,4 +65,4 @@ We envision a platform that:
 
 ---
 
-✨ *Built with innovation. Designed with purpose. Developed by Friday's.*
+✨ *Built on Monday. Designed on Tuesday. Developed by Friday's.*
