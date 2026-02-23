@@ -1,5 +1,5 @@
 # 🚀 Software Project Management System  
-### Developed by Friday's
+✨ *Built on Monday. Designed on Tuesday. Developed by Friday's.*
 
 ---
 
@@ -56,4 +56,4 @@ Become a modern and reliable solution for managing software development projects
 
 ---
 
-✨ *Built on Monday. Designed on Tuesday. Developed by Friday's.*
+## Designed by Friday's.
