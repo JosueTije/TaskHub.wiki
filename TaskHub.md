@@ -1,7 +1,7 @@
 # Developed by Friday's.
 
 ## Team Members:
-Marco Salinas 🤖/n
+Marco Salinas 🤖
 Ivan Ornelas 👾
 Fatima Alonso⭐️
 Josué Tijerina🦧
