@@ -56,4 +56,4 @@ Become a modern and reliable solution for managing software development projects
 
 ---
 
-## Designed by Friday's.
+### Designed by Friday's.
