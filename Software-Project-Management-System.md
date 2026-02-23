@@ -1,5 +1,5 @@
 # 🚀 Taskhub
-✨ *Built on Monday. Designed on Tuesday. Developed by Friday's.*
+*Built on Monday. Designed on Tuesday. Developed by Friday's.*
 
 ---
 
