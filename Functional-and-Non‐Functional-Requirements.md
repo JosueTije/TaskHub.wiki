@@ -1,7 +1,5 @@
 ## Autenticación
 
-### Descripción de requisitos del software
-
 | ID | Requerimiento | Historia de Usuario | Criterios de Aceptación |
 |---|---|---|---|
 | AUTH-001 | Login con identificación de rol (Admin, PM, Developer) | Como usuario de TaskHub, quiero iniciar sesión seleccionando mi rol para acceder a las funcionalidades correspondientes a mi perfil. | 1. El formulario muestra campos de email, contraseña y selector de rol.<br>2. El sistema valida credenciales y rol seleccionado.<br>3. Redirige al dashboard correspondiente al rol.<br>4. Mensaje de error sin revelar qué campo falló. |
@@ -11,8 +9,6 @@
 
 ## Dashboard
 
-### Descripción de requisitos del software
-
 | ID | Requerimiento | Historia de Usuario | Criterios de Aceptación |
 |---|---|---|---|
 | DASH-001 | Métricas globales: avance, tiempo real vs estimado, hitos, riesgo | Como Admin, quiero un resumen ejecutivo de todos los proyectos. | 1. Tarjetas con avance global %, tiempo real vs estimado, hitos atrasados, nivel de riesgo.<br>2. Riesgo como Low/Medium/High con color.<br>3. Datos en tiempo real.<br>4. Tendencia respecto a periodo anterior. |
@@ -20,8 +16,6 @@
 | DASH-003 | Tabla de proyectos activos con % avance, riesgo, SV, estado | Como Admin, quiero una tabla de proyectos activos con métricas clave. | 1. Columnas: nombre, % avance, riesgo, SV, estado, acción.<br>2. Indicadores de color para riesgo.<br>3. Botón ver detalles.<br>4. Ordenable por columna. |
 
 ## Proyectos
-
-### Descripción de requisitos del software
 
 | ID | Requerimiento | Historia de Usuario | Criterios de Aceptación |
 |---|---|---|---|
