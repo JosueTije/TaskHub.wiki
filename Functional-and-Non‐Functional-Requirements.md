@@ -1,5 +1,3 @@
-# 3 Requisitos funcionales y no funcionales
-
 ## Autenticación
 
 ### Descripción de requisitos del software
