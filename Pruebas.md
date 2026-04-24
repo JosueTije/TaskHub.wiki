@@ -69,3 +69,6 @@ La matriz completa de casos de prueba se encuentra documentada en el
 - resultado actual
 - estatus
 - y responsable de ejecución.
+
+# Pruebas caja blanca
+
